@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.local
+~$*
+*.FCStd[0-9]*
+*.sldprt.bak
+*.sldasm.bak
